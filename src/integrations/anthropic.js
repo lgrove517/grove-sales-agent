@@ -10,7 +10,7 @@ const API_URL = 'https://api.anthropic.com/v1/messages';
  */
 async function askClaude({ system, messages, maxTokens = 800 }) {
   const apiKey = process.env.ANTHROPIC_API_KEY;
-  const model = process.env.ANTHROPIC_MODEL || 'claude-sonnet-4-5';
+  const model = process.env.ANTHROPIC_MODEL || 'claude-sonnet-5-5';
 
   if (!apiKey) {
     return {
